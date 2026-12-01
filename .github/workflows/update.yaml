@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@v31.11.5
+      - uses: cachix/install-nix-action@v32.1.0
       - name: Save current revisions
         run: jq -r "$REVS" flake.lock > "$RUNNER_TEMP/old.txt"
       - name: nix flake update
@@ -132,7 +132,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@v31.11.5
+      - uses: cachix/install-nix-action@v32.1.0
       - name: Get the current release
         id: old
         run: |
