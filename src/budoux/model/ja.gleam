@@ -1,4 +1,4 @@
-// Generated from google/budoux v0.10.4 by codegen/models.nu. Do not edit.
+// Generated from google/budoux v0.10.5 by codegen/models.nu. Do not edit.
 
 import budoux/model.{Model}
 

@@ -8,7 +8,7 @@
     nuten.url = "github:mst-mkt/nuten";
 
     budoux-upstream = {
-      url = "github:google/budoux/v0.10.4";
+      url = "github:google/budoux/v0.10.5";
       flake = false;
     };
   };
