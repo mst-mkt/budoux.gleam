@@ -1,4 +1,4 @@
-// Generated from google/budoux v0.10.4 by codegen/quality_cases.nu. Do not edit.
+// Generated from google/budoux v0.10.5 by codegen/quality_cases.nu. Do not edit.
 
 pub const ja = [
   #("init", "今日は▁とても▁良い▁天気です。"),
