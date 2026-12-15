@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@v31.11.5
+      - uses: cachix/install-nix-action@v32.1.0
       - name: nix flake check
         run: nix flake check --no-update-lock-file
 
@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@v31.11.5
+      - uses: cachix/install-nix-action@v32.1.0
       - name: nix run .#generate
         run: nix run --no-update-lock-file .#generate
       - name: Stage generated files
@@ -74,7 +74,7 @@ jobs:
         with:
           version-file: .tool-versions
           version-type: strict
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         if: ${{ matrix.target == 'javascript' }}
         with:
           node-version-file: .tool-versions
