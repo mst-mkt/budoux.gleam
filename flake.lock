@@ -3,16 +3,16 @@
     "budoux-upstream": {
       "flake": false,
       "locked": {
-        "lastModified": 1794798863,
-        "narHash": "sha256-OOfPWPRKa6W3vepIwowNWgFMMubI00CqZfRYEdTNsks=",
+        "lastModified": 1797425572,
+        "narHash": "sha256-sfOYs847QA3hdHtlJJ24lW0XpBtx/Y3qrr8ora6gshQ=",
         "owner": "google",
         "repo": "budoux",
-        "rev": "6dbda5e74adc32002e8b4ef7a25a66342b82efaa",
+        "rev": "d6cba4664d1e3fff1389e4838f9a6a3ff00edacb",
         "type": "github"
       },
       "original": {
         "owner": "google",
-        "ref": "v0.10.4",
+        "ref": "v0.11.0",
         "repo": "budoux",
         "type": "github"
       }
